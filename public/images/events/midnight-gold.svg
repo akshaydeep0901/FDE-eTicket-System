@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="60%" stop-color="#451a03"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g2)"/>
+  <circle cx="670" cy="340" r="150" fill="#fbbf24" fill-opacity="0.18"/>
+  <rect x="64" y="72" width="184" height="36" rx="18" fill="#fde68a" fill-opacity="0.2"/>
+  <text x="156" y="95" text-anchor="middle" fill="#fde68a" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">CHARITY RAFFLE</text>
+  <text x="64" y="188" fill="#ffffff" font-family="system-ui, sans-serif" font-size="44" font-weight="800">Midnight Gold</text>
+  <text x="64" y="238" fill="#fde68a" font-family="system-ui, sans-serif" font-size="34" font-weight="700">120 Limited Numbered Tickets</text>
+  <text x="64" y="340" fill="#fef3c7" font-family="monospace" font-size="20">GRAND PRIZE: $15,000 + VIP PASSES</text>
+</svg>

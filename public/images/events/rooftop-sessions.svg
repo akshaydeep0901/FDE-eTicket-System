@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="g7" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="60%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g7)"/>
+  <rect x="64" y="72" width="176" height="36" rx="18" fill="#fed7aa" fill-opacity="0.22"/>
+  <text x="152" y="95" text-anchor="middle" fill="#ffedd5" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">ACOUSTIC NIGHT</text>
+  <text x="64" y="188" fill="#ffffff" font-family="system-ui, sans-serif" font-size="44" font-weight="800">Rooftop Sessions</text>
+  <text x="64" y="238" fill="#ffedd5" font-family="system-ui, sans-serif" font-size="32" font-weight="700">Intimate Numbered Lounge</text>
+</svg>
