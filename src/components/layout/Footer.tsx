@@ -22,7 +22,7 @@ export function Footer() {
           <Link href="/login" className="hover:text-slate-900">
             Sign in
           </Link>
-          <span className="text-xs text-slate-400">Backend-ready REST contracts + MSW</span>
+          <span className="text-xs text-slate-600">Backend-ready REST contracts + MSW</span>
         </div>
       </div>
     </footer>

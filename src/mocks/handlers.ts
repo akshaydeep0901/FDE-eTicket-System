@@ -27,6 +27,20 @@ async function networkDelay(): Promise<void> {
 }
 
 export const handlers = [
+  // CORS preflight handler for cross-origin test environments (jsdom)
+  http.options(`${API_BASE}/*`, ({ request }) => {
+    const origin = request.headers.get("Origin") ?? "*";
+    return new HttpResponse(null, {
+      status: 204,
+      headers: {
+        "Access-Control-Allow-Origin": origin,
+        "Access-Control-Allow-Methods": "GET,POST,PUT,PATCH,DELETE,OPTIONS",
+        "Access-Control-Allow-Headers": "Content-Type, Authorization",
+        "Access-Control-Allow-Credentials": "true",
+      },
+    });
+  }),
+
   // Auth: Login
   http.post(`${API_BASE}/auth/login`, async ({ request }) => {
     await networkDelay();

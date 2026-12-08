@@ -7,7 +7,7 @@ import { ToastProvider } from "@/components/ui/ToastProvider";
 import { AuthProvider } from "@/features/auth/AuthProvider";
 import { env } from "@/lib/env";
 
-const MocksReadyContext = createContext<boolean>(!env.useMocks);
+export const MocksReadyContext = createContext<boolean>(!env.useMocks);
 
 export function useMocksReady(): boolean {
   return useContext(MocksReadyContext);
